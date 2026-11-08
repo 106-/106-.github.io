@@ -83,7 +83,7 @@
               class="link-item"
               target="_blank"
               rel="noopener"
-              onclick="gaClick('github/106-')"
+              onclick="gaClick('github/106-', this)"
             >
               <div class="link-icon"><i class="fab fa-github"></i></div>
               <div class="link-content">
@@ -95,7 +95,7 @@
               class="link-item"
               target="_blank"
               rel="noopener"
-              onclick="gaClick('linkedin/t106')"
+              onclick="gaClick('linkedin/t106', this)"
             >
               <div class="link-icon"><i class="fab fa-linkedin"></i></div>
               <div class="link-content">
@@ -107,7 +107,7 @@
               class="link-item"
               target="_blank"
               rel="noopener"
-              onclick="gaClick('@___106___')"
+              onclick="gaClick('@___106___', this)"
             >
               <div class="link-icon"><i class="fab fa-twitter"></i></div>
               <div class="link-content">
@@ -119,7 +119,7 @@
               class="link-item"
               target="_blank"
               rel="noopener"
-              onclick="gaClick('slideshare/__106__')"
+              onclick="gaClick('slideshare/__106__', this)"
             >
               <div class="link-icon"><i class="fab fa-slideshare"></i></div>
               <div class="link-content">
@@ -131,7 +131,7 @@
               class="link-item"
               target="_blank"
               rel="noopener"
-              onclick="gaClick('Steam/__106__')"
+              onclick="gaClick('Steam/__106__', this)"
             >
               <div class="link-icon"><i class="fab fa-steam"></i></div>
               <div class="link-content">
@@ -193,7 +193,7 @@
                   url +
                   '" class="link-item link-item--compact" target="_blank" rel="noopener" onclick="gaClick(\'commit:' +
                   escapeHtml(c.repo) +
-                  "')\">" +
+                  "', this)\">" +
                   '<div class="link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="22" height="22"><line x1="2" y1="12" x2="7" y2="12"/><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/><line x1="17" y1="12" x2="22" y2="12"/></svg></div>' +
                   '<div class="link-content">' +
                   '<div class="link-title commit-message">' +
@@ -215,11 +215,15 @@
           });
       }
 
-      function gaClick(label) {
+      function gaClick(label, link) {
         if (typeof gtag !== "undefined") {
           gtag("event", "click", {
             event_category: "outbound_link",
             event_label: label,
+            link_url: link.href,
+            link_domain: link.hostname,
+            link_text: link.textContent.trim(),
+            outbound: link.hostname !== window.location.hostname,
           });
         }
       }
