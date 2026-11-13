@@ -1,5 +1,11 @@
 [
   {
+    "repo": "106-/rei-workspace",
+    "message": "Initial commit",
+    "sha": "d853f1ad8428a73a9b95e8896de234c35ed84988",
+    "date": "2026-11"
+  },
+  {
     "repo": "106-/106-.github.io",
     "message": "`click` のダブルカウントに対応",
     "sha": "44866ba507515a1c9a8e9c40221ce8794eec3d65",
@@ -33,12 +39,6 @@
     "repo": "106-/r-type-tactics-save-editor",
     "message": "Update README",
     "sha": "cea91832c8f1c0baecec511c367cdcb720e6c031",
-    "date": "2026-09"
-  },
-  {
-    "repo": "106-/r-type-tactics-save-editor",
-    "message": "Add save folder path copy button",
-    "sha": "25fb7035e33d325fcdc2e89dbdd343ef5d668a6c",
     "date": "2026-09"
   }
 ]
