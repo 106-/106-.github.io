@@ -1,6 +1,24 @@
 [
   {
-    "repo": "106-/rei-workspace",
+    "repo": "106-/late-night-coding",
+    "message": "Rework the can grip: palm on the can, fingers wrap joint by joint, thumb round the far side",
+    "sha": "56133a667de1817b340a1c8ad61b669088b5bf6e",
+    "date": "2026-11"
+  },
+  {
+    "repo": "106-/late-night-coding",
+    "message": "Restore face shape key names so Rei blinks again; leave the smile unbound",
+    "sha": "d7204d96e9c5965aedd29970e9cc78b0f22ca40c",
+    "date": "2026-11"
+  },
+  {
+    "repo": "106-/late-night-coding",
+    "message": "Rename to よふかしコーディング / Late-Night Coding",
+    "sha": "df1c74863aa1c159be5dbc09ed068ec1b53bccfb",
+    "date": "2026-11"
+  },
+  {
+    "repo": "106-/late-night-coding",
     "message": "Initial commit",
     "sha": "d853f1ad8428a73a9b95e8896de234c35ed84988",
     "date": "2026-11"
@@ -21,24 +39,6 @@
     "repo": "106-/niconikolai-yezhov",
     "message": "Jevを使った分類へシフトする",
     "sha": "ff145fdd4f4b03e196412343756f00e006a59d4c",
-    "date": "2026-09"
-  },
-  {
-    "repo": "106-/r-type-tactics-save-editor",
-    "message": "Fix: encode long Kraken matches with canonical extended lengths",
-    "sha": "30476c6f688febee020fe07fac8a287dce9638ca",
-    "date": "2026-09"
-  },
-  {
-    "repo": "106-/r-type-tactics-save-editor",
-    "message": "Add an option to skip data compression",
-    "sha": "cf7f51abfb0dcddf1dbaf1fd6eb18cc6937e0e57",
-    "date": "2026-09"
-  },
-  {
-    "repo": "106-/r-type-tactics-save-editor",
-    "message": "Update README",
-    "sha": "cea91832c8f1c0baecec511c367cdcb720e6c031",
     "date": "2026-09"
   }
 ]
