@@ -44,6 +44,7 @@ var scripts_gp = [
 ];
 var scripts_bm = ["js/bm/main.js"];
 var scripts_rain = ["js/rain/main.js"];
+var scripts_foam = ["js/foam/main.js"];
 
 // URL のクエリパラメータを取得するヘルパー関数
 function getQueryParam(param) {
@@ -54,7 +55,7 @@ function alter() {
   var mode = getQueryParam("mode");
 
   // モードが明示されている場合は、そのモードで固定
-  if (mode === "rez" || mode === "gp" || mode === "bm" || mode === "rain") {
+  if (mode === "rez" || mode === "gp" || mode === "bm" || mode === "rain" || mode === "foam") {
     if (mode === "rez") {
       // rez 用のコンテナ（canvas）を作成
       var el = document.createElement("canvas");
@@ -79,14 +80,18 @@ function alter() {
       el.id = "canvas";
       document.body.appendChild(el);
       scripts = scripts_rain;
+    } else if (mode === "foam") {
+      var el = document.createElement("canvas");
+      el.id = "canvas";
+      document.body.appendChild(el);
+      scripts = scripts_foam;
     }
     loadScript();
   } else {
-    // クエリパラメータで指定がない場合は乱数で選択
-    // 等確率で4つのモードから選択
-    // var idx = getMultinomialRandom([0.25, 0.25, 0.25, 0.25]);
-    // しばらくは100%でBoltzmann Machine を表示しておきたい
-    var idx = 2;
+    // 5つのモードから等確率で選択する場合
+    // var idx = getMultinomialRandom([0.2, 0.2, 0.2, 0.2, 0.2]);
+    // しばらくは泡沫（foam）で固定
+    var idx = 4;
     if (idx == 0) {
       var el = document.createElement("canvas");
       el.id = "canvas";
@@ -107,6 +112,11 @@ function alter() {
       el.id = "canvas";
       document.body.appendChild(el);
       scripts = scripts_rain;
+    } else if (idx == 4) {
+      var el = document.createElement("canvas");
+      el.id = "canvas";
+      document.body.appendChild(el);
+      scripts = scripts_foam;
     }
     loadScript();
   }

@@ -7,6 +7,34 @@
   z-index: -1;
 }
 
+#foam-credit {
+  position: absolute;
+  right: max(12px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(24, 24, 23, 0.8);
+  color: #deded7;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+#foam-credit small {
+  color: #babbb6;
+  font-size: 11px;
+  margin-right: 2px;
+}
+
+#foam-credit:hover,
+#foam-credit:focus-visible {
+  background: #181817;
+  color: #fff;
+}
+
 #content {
   position: absolute;
   top: 0;
