@@ -1,5 +1,17 @@
 [
   {
+    "repo": "106-/106-.github.io",
+    "message": "背景をUnderworldのRezにする",
+    "sha": "2fbb367ba5a1c398db3e9d545a6716f09c61f6a0",
+    "date": "2026-12"
+  },
+  {
+    "repo": "106-/underworld-rez-simulator",
+    "message": "INITIAL COMMIT",
+    "sha": "9db2e92721d33ec06629626a005f1d2ae3c64bc9",
+    "date": "2026-12"
+  },
+  {
     "repo": "106-/late-night-coding",
     "message": "Rework the can grip: palm on the can, fingers wrap joint by joint, thumb round the far side",
     "sha": "56133a667de1817b340a1c8ad61b669088b5bf6e",
@@ -28,17 +40,5 @@
     "message": "`click` のダブルカウントに対応",
     "sha": "44866ba507515a1c9a8e9c40221ce8794eec3d65",
     "date": "2026-11"
-  },
-  {
-    "repo": "106-/doge-election-community",
-    "message": "INITIAL COMMIT",
-    "sha": "3474086f3475f85d2a2fe2f30edb4ae9d07533c9",
-    "date": "2026-10"
-  },
-  {
-    "repo": "106-/niconikolai-yezhov",
-    "message": "Jevを使った分類へシフトする",
-    "sha": "ff145fdd4f4b03e196412343756f00e006a59d4c",
-    "date": "2026-09"
   }
 ]
